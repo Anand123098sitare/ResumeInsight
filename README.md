@@ -1,6 +1,6 @@
-# 🚀 ResumeInsight — AI-Powered Resume Analyzer
+# HireSense — AI-Powered Resume Analyzer
 
-**ResumeInsight** is an **AI-driven full-stack application** that analyzes resumes, extracts structured information, and evaluates candidate–job fit using advanced NLP models.  
+**HireSense** is an **AI-driven full-stack application** that analyzes resumes, extracts structured information, and evaluates candidate–job fit using advanced NLP models.  
 It performs **keyword extraction, NER, cosine similarity scoring**, and provides **actionable suggestions** to help users optimize their resumes for specific job descriptions.
 
 ---
@@ -39,7 +39,7 @@ It performs **keyword extraction, NER, cosine similarity scoring**, and provides
 ## 📂 Project Structure
 
 ```plaintext
-ResumeInsight/
+HireSense/
 │
 ├── backend/
 │   ├── app.py
