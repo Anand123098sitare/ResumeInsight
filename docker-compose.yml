@@ -40,7 +40,7 @@ services:
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost}
       SPRING_PROFILE: ${SPRING_PROFILE:-default}
     ports:
-      - "8080:8080"
+      - "10000:10000"
     networks:
       - hiresense-net
 
